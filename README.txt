@@ -1,0 +1,1 @@
+This backup contains the storefront assets, the Cloudflare Worker build, and a snapshot of the public catalog and its gallery images. The Worker requires its original bindings or a server adapter and is not ready to run on Nginx alone. Server secrets are not included.
