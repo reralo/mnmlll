@@ -1,0 +1,16 @@
+export const categoryNames = {
+  tee: ['T-SHIRTS', 'تیشرت'],
+  jacket: ['JACKETS', 'جکت'],
+  hoodie: ['HOODIES', 'هودی'],
+  sweat: ['SWEATSHIRTS', 'دورس یقه‌گرد'],
+  joggers: ['JOGGERS', 'جاگر'],
+  jeans: ['JEANS', 'شلوار جین'],
+  shirt: ['SHIRTS', 'پیراهن'],
+  vest: ['SLEEVELESS TEES', 'وست (تیشرت حلقه‌ای)'],
+  coat: ['COATS', 'کاپشن'],
+  socks: ['SOCKS', 'جوراب'],
+  cargo: ['CARGO PANTS', 'کارگو'],
+  trousers: ['TROUSERS', 'شلوار'],
+  outervest: ['OUTERWEAR VESTS', 'ژیله'],
+  shoes: ['SHOES', 'کفش'],
+};
