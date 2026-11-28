@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="کالکشن عمده‌فروشی پوشاک استریت‌ویر مردانه مینیمال. رگال را مرور کنید و برای دریافت لیست همکاری پیام دهید.">
+  <meta name="theme-color" content="#e9e9e9">
+  <title>MINIMAL COUTURE | عمده‌فروشی پوشاک مردانه</title>
+  <link rel="stylesheet" href="/style.css?v=fall-winter-2026">
+  <link rel="stylesheet" href="/cart.css?v=checkout-discount">
+  <script type="module" src="/rack.js?v=fall-winter-2026"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="wordmark" href="/#home" aria-label="مینیمال، خانه" dir="ltr">MINIMAL<span>COUTURE STUDIO</span></a>
+    <nav aria-label="منوی اصلی">
+      <a href="/#rack">رگال</a>
+      <a href="/#collection">کالکشن</a>
+    </nav>
+    <button type="button" id="cart-open" class="action small">سبد خرید <span id="cart-count">۰</span></button>
+  </header>
+  <main id="home">
+    <section class="hero" id="rack" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title" lang="en" dir="ltr">MINIMAL</h1>
+        <section class="video-banner" aria-label="FALL/WINTER 2026">
+          <video muted playsinline loop preload="none" poster="/assets/minimal-banner.webp" aria-hidden="true"></video>
+          <strong lang="en" dir="ltr">FALL/WINTER 2026</strong>
+        </section>
+        <p class="hero-title-fa">عمده‌فروشی استریت‌ویر مردانه</p>
+        <p class="muted">برای دیدن نمای جلو، لباس را لمس کنید یا نشانگر را روی آن ببرید.</p>
+      </div>
+      <div class="stage">
+        <div class="rod" aria-hidden="true"></div>
+        <div class="rack-scroller">
+          <div class="rack-items" dir="ltr" aria-label="دسته‌های رگال"></div>
+        </div>
+      </div>
+      <p class="rack-scroll-note">برای دیدن همهٔ لباس‌ها رگال را به چپ یا راست بکشید.</p>
+      <div class="selection" aria-live="polite">
+        <span class="selection-en" dir="ltr" lang="en" id="category-en" hidden></span>
+        <span id="category-fa">دسته‌های رگال</span>
+      </div>
+      <a class="action hero-action" href="#featured" id="view-category">مشاهده کالکشن</a>
+    </section>
+    <section id="collection" class="collection">
+      <div class="section-heading">
+        <div><p class="section-en" lang="en" dir="ltr">THE COLLECTION</p><h2>کالکشن مینیمال</h2></div>
+        <div class="filters" aria-label="فیلتر دسته‌ها"></div>
+      </div>
+      <a class="product-back" href="/#collection">بازگشت به کالکشن</a>
+      <div id="featured" class="cards" tabindex="-1">
+      </div>
+      <p id="catalog-message" role="status" hidden></p>
+    </section>
+    <section id="wholesale" class="wholesale">
+      <div><h2>همکاری عمده با مینیمال</h2><p>برای دریافت لیست قیمت همکاری، رنگ‌بندی، سایز و موجودی، در دایرکت نام فروشگاه، شهر و دسته‌های موردنظرتان را بفرستید.</p></div>
+      <a class="action" href="https://ig.me/m/minimalcouture_studio" target="_blank" rel="noopener noreferrer">پیام در اینستاگرام</a>
+    </section>
+  </main>
+  <footer>
+    <a class="wordmark" href="/#home" dir="ltr">MINIMAL<span>COUTURE STUDIO</span></a>
+    <nav class="footer-social" aria-label="شبکه‌های اجتماعی مینیمال">
+      <a href="https://www.instagram.com/minimalcouture_studio/" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام مینیمال">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://t.me/miniaml177" target="_blank" rel="noopener noreferrer" aria-label="کانال تلگرام مینیمال">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M21.6 3.8 18.5 20c-.2 1.1-.8 1.3-1.7.8l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.4-8.5c.4-.4-.1-.6-.6-.2L6 13.4l-5-1.6c-1.1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.1.9z"/></svg>
+      </a>
+    </nav>
+    <a class="trust-seal" referrerpolicy="origin" target="_blank" rel="noopener" href="https://trustseal.enamad.ir/?id=8765946&amp;Code=mxecfXzvnH1MmVxR4ukY3hgBm4SgJdBr">
+      <img referrerpolicy="origin" src="https://trustseal.enamad.ir/logo.aspx?id=8765946&amp;Code=mxecfXzvnH1MmVxR4ukY3hgBm4SgJdBr" alt="" code="mxecfXzvnH1MmVxR4ukY3hgBm4SgJdBr">
+      <span>استعلام اینماد</span>
+    </a>
+  </footer>
+  <dialog id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-heading">
+      <h2 id="cart-title">سبد خرید عمده</h2>
+      <form method="dialog"><button class="action small" aria-label="بستن سبد خرید">بستن</button></form>
+    </div>
+    <p id="cart-notice" role="status" hidden></p>
+    <div id="cart-lines"></div>
+    <p id="cart-total"></p>
+    <form id="cart-discount" hidden>
+      <label for="discount-code">کد تخفیف</label>
+      <div class="discount-controls">
+        <input id="discount-code" type="text" dir="auto" maxlength="50" autocomplete="off" required>
+        <button type="submit" class="action small">اعمال کد</button>
+      </div>
+      <p id="discount-status" role="status"></p>
+      <p id="discount-total" hidden></p>
+    </form>
+    <form id="cart-shipping" hidden>
+      <label for="delivery-carrier">روش ارسال سفارش</label>
+      <select id="delivery-carrier" required>
+        <option value="">انتخاب روش ارسال</option>
+        <option value="tipax">تیپاکس</option>
+        <option value="vatan">باربری وطن</option>
+        <option value="mahex">ماهکس</option>
+        <option value="post">پست</option>
+        <option value="chapar">چاپار</option>
+      </select>
+      <button type="submit" class="action">تأیید روش ارسال</button>
+      <p id="checkout-status" role="status" hidden>روش ارسال انتخاب شد. پرداخت آنلاین هنوز فعال نشده است.</p>
+    </form>
+  </dialog>
+</body>
+</html>
