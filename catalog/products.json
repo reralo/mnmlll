@@ -1,0 +1,114 @@
+[
+  {
+    "code": "1048",
+    "category": "hoodie",
+    "price": 4700000,
+    "name": "هودی ساده MINIMAL",
+    "updated": "2026-11-27T21:12:46.786Z",
+    "image": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z",
+    "fabric": "",
+    "colors": "دودی، استخوانی، سبز، مشکی، ملانژ، قهوه‌ای",
+    "sizes": "S, M, L, L, XL",
+    "pack": "5",
+    "description": "هودی ساده با جیب کانگورویی. ترکیب هر سری: یک S، یک M، دو L و یک XL.",
+    "sourceMax": null,
+    "photos": [
+      {
+        "label": "تن‌خور",
+        "url": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z&photo=0"
+      },
+      {
+        "label": "دودی",
+        "url": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z&photo=1"
+      },
+      {
+        "label": "استخوانی",
+        "url": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z&photo=2"
+      },
+      {
+        "label": "سبز",
+        "url": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z&photo=3"
+      },
+      {
+        "label": "مشکی",
+        "url": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z&photo=4"
+      },
+      {
+        "label": "ملانژ",
+        "url": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z&photo=5"
+      },
+      {
+        "label": "قهوه‌ای",
+        "url": "/product-image/1048?v=2026-11-27T21%3A12%3A46.786Z&photo=6"
+      }
+    ]
+  },
+  {
+    "code": "1064",
+    "category": "coat",
+    "price": 4000000,
+    "name": "کاپشن ZARA",
+    "updated": "2026-11-27T20:27:28.009Z",
+    "image": "/product-image/1064?v=2026-11-27T20%3A27%3A28.009Z",
+    "fabric": "",
+    "colors": "مشکی، سبز، استخوانی، طوسی تیره، بی ام اس کرم",
+    "sizes": "M, L, XL",
+    "pack": "3",
+    "description": "کاپشن پافر یقه‌ ایستاده با زیپ سرتاسری و دوخت افقی.",
+    "sourceMax": null,
+    "photos": [
+      {
+        "label": "تن‌خور",
+        "url": "/product-image/1064?v=2026-11-27T20%3A27%3A28.009Z&photo=0"
+      },
+      {
+        "label": "استخوانی",
+        "url": "/product-image/1064?v=2026-11-27T20%3A27%3A28.009Z&photo=1"
+      },
+      {
+        "label": "مشکی",
+        "url": "/product-image/1064?v=2026-11-27T20%3A27%3A28.009Z&photo=2"
+      },
+      {
+        "label": "بی ام اس کرم",
+        "url": "/product-image/1064?v=2026-11-27T20%3A27%3A28.009Z&photo=3"
+      },
+      {
+        "label": "طوسی تیره",
+        "url": "/product-image/1064?v=2026-11-27T20%3A27%3A28.009Z&photo=4"
+      },
+      {
+        "label": "سبز",
+        "url": "/product-image/1064?v=2026-11-27T20%3A27%3A28.009Z&photo=5"
+      }
+    ]
+  },
+  {
+    "code": "2169",
+    "category": "tee",
+    "price": 2800000,
+    "name": "فیت شرت",
+    "updated": "2026-11-26T21:18:26.745Z",
+    "image": "/product-image/2169?v=2026-11-26T21%3A18%3A26.745Z",
+    "fabric": "پارچه کش ریپ دولا ضخیم",
+    "colors": "ملانژ، مشکی",
+    "sizes": "S، M، L، XL",
+    "pack": "4",
+    "description": "",
+    "sourceMax": null,
+    "photos": [
+      {
+        "label": "روی مدل",
+        "url": "/product-image/2169?v=2026-11-26T21%3A18%3A26.745Z&photo=0"
+      },
+      {
+        "label": "مشکی",
+        "url": "/product-image/2169?v=2026-11-26T21%3A18%3A26.745Z&photo=1"
+      },
+      {
+        "label": "ملانژ",
+        "url": "/product-image/2169?v=2026-11-26T21%3A18%3A26.745Z&photo=2"
+      }
+    ]
+  }
+]
