@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مدیریت محصولات | MINIMAL</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/admin.css">
+  <script type="module" src="/admin.js?v=seven-photos"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="wordmark" href="/" dir="ltr">MINIMAL<span>COUTURE STUDIO</span></a>
+    <a href="/#collection">مشاهده کالکشن</a>
+  </header>
+  <main class="admin">
+    <h1>مدیریت محصولات</h1>
+    <form id="product-form" enctype="multipart/form-data">
+      <h2 id="form-title">ثبت محصول</h2>
+      <label>عکس‌های محصول<input name="image" type="file" accept="image/*" multiple></label>
+      <p class="form-note">حداکثر ۷ عکس با حجم مجموع ۸ مگابایت. اگر در ویرایش عکس جدید انتخاب کنی، جایگزین عکس‌های فعلی می‌شود.</p>
+      <img id="preview" alt="پیش‌نمایش عکس محصول" hidden>
+      <div class="fields">
+        <label>کد محصول<input name="code" type="text" dir="auto" maxlength="50" required></label>
+        <label>نام محصول (اختیاری)<input name="name" type="text" maxlength="100"></label>
+        <label>دسته‌بندی<select name="category" required><option value="">انتخاب دسته</option></select></label>
+        <label>قیمت هر عدد (تومان)<input name="price" type="text" inputmode="numeric" maxlength="18" required></label>
+        <label>جنس پارچه<input name="fabric" type="text" maxlength="200"></label>
+        <label>رنگ‌بندی<input name="colors" type="text" maxlength="100"></label>
+        <label>تعداد در سری<input name="pack" type="text" inputmode="numeric" maxlength="4"></label>
+      </div>
+      <fieldset class="size-field">
+        <legend>سایزهای محصول</legend>
+        <div class="size-options">
+          <label><input type="checkbox" name="standardSize" value="S"> اسمال <bdi>S</bdi></label>
+          <label><input type="checkbox" name="standardSize" value="M"> مدیوم <bdi>M</bdi></label>
+          <label><input type="checkbox" name="standardSize" value="L"> لارج <bdi>L</bdi></label>
+          <label><input type="checkbox" name="standardSize" value="XL"> ایکس لارج <bdi>XL</bdi></label>
+          <label><input type="checkbox" name="standardSize" value="XXL"> دو ایکس لارج <bdi>XXL</bdi></label>
+        </div>
+        <label>سایز دیگر (اختیاری)<input name="otherSizes" type="text" maxlength="100" dir="auto"></label>
+      </fieldset>
+      <label>توضیحات محصول<textarea name="description" rows="3" maxlength="420"></textarea></label>
+      <div class="form-actions"><button class="action" type="submit">ذخیره در سایت</button><button class="action small" type="reset" hidden>انصراف از ویرایش</button></div>
+      <p id="save-status" role="status" aria-live="polite"></p>
+    </form>
+    <section aria-labelledby="registered">
+      <h2 id="registered">محصولات ثبت‌شده</h2>
+      <p id="list-status" role="status">در حال دریافت محصولات…</p>
+      <div id="product-list"></div>
+    </section>
+  </main>
+</body>
+</html>
